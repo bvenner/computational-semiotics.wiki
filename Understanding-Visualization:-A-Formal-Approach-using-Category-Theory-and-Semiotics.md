@@ -1,0 +1,3 @@
+http://arxiv.org/pdf/1311.4376v1.pdf
+
+A disapointing paper.  Ignores the historical development of semiotics (Deely) or the analysis of signs a la Peirce.  I did find their criticism of the "structuralist" approach of Goguen's algebraic semiotics informative, but this seems to be a problem in any logical system - if logic is the formal treatment of signs, where do the signs come from?  Something like Rosen's modeling relation seems necessary.   
